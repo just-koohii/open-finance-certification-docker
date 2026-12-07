@@ -1,0 +1,19 @@
+conformance-suite/suite-caller.sh
+  s_70983afb780e50::t_3484bd63df2fc2 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "803127d2cd039d996cf56026d3d40d6727be401b",
+  "prompts": {},
+  "sessions": {
+    "s_70983afb780e50": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b660ad71-de6c-46f5-9ad7-fca79387819a",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Hugo Mendes <hugo@iniciador.com.br>"
+    }
+  }
+}
